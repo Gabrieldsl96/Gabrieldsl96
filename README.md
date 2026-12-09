@@ -1,7 +1,8 @@
 <h1 align="center">Gabriel Lemos</h1>
 
 <p align="center">
-  <strong>Software Engineer · Full Stack</strong>
+  <strong>AI Engineer · Full Stack</strong><br>
+  Sites, sistemas e automações com IA
 </p>
 
 <p align="center">
@@ -17,6 +18,19 @@
 Sou desenvolvedor full stack há mais de 3 anos, com experiência em sistemas para áreas fiscais, financeiras, contábeis, entre outras áreas sempre lidando com alto volume de dados, integrações governamentais e regras de negócio que não admitem erro de cálculo. Boa parte do meu trabalho consiste em transformar processos manuais e repetitivos em automações confiáveis, reduzindo tempo de operação e custo para o negócio.
 
 Gosto de projetos em que a decisão técnica tem consequência clara: pipelines de dados que precisam rodar todos os dias, APIs que sustentam operação, painéis de BI que orientam a gestão e aplicações com LLMs que resolvem um problema concreto em vez de servirem só de vitrine.
+
+---
+
+## Projetos
+
+Telas, arquitetura e decisões técnicas de cada um estão no [portfólio](https://portifolio.gdsl.com.br).
+
+| Projeto | O que resolve |
+|---|---|
+| [**Deskly**](https://portifolio.gdsl.com.br/projetos/deskly/) | Service desk com triagem por agente de IA: categoria, prioridade, SLA, fila e primeira resposta saem antes de um técnico abrir o chamado |
+| [**Prisma BI**](https://portifolio.gdsl.com.br/projetos/prisma-bi/) | BI multi-tenant para varejo: 9 painéis, permissão por indicador e ETL configurável pela interface, carregando o ERP em cubos agendados |
+| [**Stockly**](https://portifolio.gdsl.com.br/projetos/stockly/) | Controle de estoque sobre um razão de movimentações imutável: saldo confiável, alerta de ruptura, curva ABC e rastreabilidade |
+| [**TalentFlow**](https://portifolio.gdsl.com.br/projetos/talent-flow/) | Vagas com triagem automática de currículos: score de aderência de 0 a 100 e fila do recrutador já ordenada |
 
 ---
 
